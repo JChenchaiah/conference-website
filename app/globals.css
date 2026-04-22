@@ -1,0 +1,189 @@
+nextjs-portal {
+  display: none !important;
+}
+body{
+margin:0;
+font-family:Arial;
+}
+
+/* Navbar */
+
+.navbar{
+background:#0b3d91;
+padding:15px 0;
+}
+
+.container{
+width:90%;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo a{
+color:white;
+font-size:22px;
+font-weight:bold;
+text-decoration: none;
+}
+
+.menu{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+font-size:16px;
+}
+
+.menu a:hover{
+color:#ffd700;
+}
+/* HERO SECTION */
+
+.hero{
+height:500px;
+background:url('/conference.jpg') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.5);
+padding:40px;
+border-radius:10px;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.hero-details{
+display:flex;
+gap:20px;
+justify-content:center;
+margin-bottom:20px;
+}
+
+.register-btn{
+background:#ff6600;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+.register-btn:hover{
+background:#ff4500;
+}
+
+/* ABOUT */
+
+.about{
+padding:60px 20px;
+text-align:center;
+}
+
+.about h2{
+margin-bottom:20px;
+}
+
+/* SPEAKERS */
+
+.speakers{
+padding:60px 20px;
+text-align:center;
+}
+
+.speaker-grid{
+display:flex;
+gap:30px;
+justify-content:center;
+margin-top:30px;
+}
+
+.speaker-card img{
+width:200px;
+border-radius:10px;
+}
+
+/* TOPICS */
+
+.topics{
+background:#f4f4f4;
+padding:60px 20px;
+text-align:center;
+}
+
+.topic-list{
+list-style:none;
+padding:0;
+}
+
+.topic-list li{
+margin:10px 0;
+font-size:18px;
+}
+
+/* SCHEDULE */
+
+.schedule{
+padding:60px 20px;
+text-align:center;
+}
+
+.schedule-item{
+margin-bottom:20px;
+}
+
+/* CTA */
+
+.cta{
+background:#0b3d91;
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+.cta-btn{
+background:#ff6600;
+padding:12px 25px;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+/* SPONSORS */
+
+.sponsors{
+padding:60px 20px;
+text-align:center;
+}
+
+.sponsor-logos img{
+height:60px;
+margin:20px;
+}
+
+/* FOOTER */
+
+.footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
